@@ -1,0 +1,16 @@
+From: office@clinic-8475.example
+To: pa-intake@payer.example
+Subject: PA request - David Johnson
+Date: 26 Jan 2026
+
+Hello,
+
+Please process a prior auth for David Johnson (DOB February 6, 1944, member MBR4420719).
+Requested: denosumab, 60 mg subcutaneous every 6 months.
+Diagnosis: postmenopausal osteoporosis, M81.0.
+
+
+Ordering provider is Dr. Laura Jensen (NPI 1402938475).
+
+Thanks,
+Front desk

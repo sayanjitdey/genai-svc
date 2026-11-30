@@ -1,0 +1,19 @@
+{
+  "file": "letter_014.txt",
+  "expected": {
+    "patient_name": "Daniel Wright",
+    "date_of_birth": "1951-12-12",
+    "member_id": "MBR7712340",
+    "provider_name": "Dr. Fatima Rahman",
+    "provider_npi": "1735928460",
+    "drug_requested": "sacubitril/valsartan",
+    "dose_frequency": "49/51mg PO BID",
+    "diagnosis": "heart failure with reduced EF",
+    "icd10": "I50.22",
+    "request_date": "2026-02-04",
+    "urgency": "standard"
+  },
+  "tags": [
+    "pipe"
+  ]
+}

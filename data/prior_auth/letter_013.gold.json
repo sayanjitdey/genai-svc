@@ -1,0 +1,19 @@
+{
+  "file": "letter_013.txt",
+  "expected": {
+    "patient_name": "Karen Brown",
+    "date_of_birth": "1992-03-21",
+    "member_id": "MBR5539027",
+    "provider_name": "Dr. Peter Novak",
+    "provider_npi": "1283746591",
+    "drug_requested": "insulin glargine",
+    "dose_frequency": "20u SQ qhs",
+    "diagnosis": "type 1 diabetes mellitus",
+    "icd10": "E10.9",
+    "request_date": "2026-02-02",
+    "urgency": "urgent"
+  },
+  "tags": [
+    "terse"
+  ]
+}

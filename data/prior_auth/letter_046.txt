@@ -1,0 +1,16 @@
+From: office@clinic-8475.example
+To: pa-intake@payer.example
+Subject: PA request - Ricardo Morales
+Date: 20 Apr 2026
+
+Hello,
+
+Please process a prior auth for Ricardo Morales (DOB December 6, 1970, member MBR4466198).
+Requested: etanercept, 50 mg subcutaneous weekly.
+Diagnosis: psoriatic arthritis, L40.50.
+
+
+Ordering provider is Dr. Laura Jensen (NPI 1402938475).
+
+Thanks,
+Front desk

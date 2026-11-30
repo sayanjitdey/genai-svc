@@ -1,0 +1,19 @@
+{
+  "file": "letter_034.txt",
+  "expected": {
+    "patient_name": "Raymond Mitchell",
+    "date_of_birth": "1942-12-03",
+    "member_id": "MBR9970415",
+    "provider_name": "Dr. Mei Lin Zhao",
+    "provider_npi": "1857293640",
+    "drug_requested": "omalizumab",
+    "dose_frequency": "150 mg subcutaneous every 4 weeks",
+    "diagnosis": "moderate persistent asthma",
+    "icd10": "J45.40",
+    "request_date": "2026-03-23",
+    "urgency": "standard"
+  },
+  "tags": [
+    "email"
+  ]
+}

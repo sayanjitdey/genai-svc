@@ -1,0 +1,19 @@
+{
+  "file": "letter_002.txt",
+  "expected": {
+    "patient_name": "James O'Connor",
+    "date_of_birth": "1971-11-02",
+    "member_id": "MBR8830155",
+    "provider_name": "Dr. Priya Raman",
+    "provider_npi": "1928374650",
+    "drug_requested": "semaglutide",
+    "dose_frequency": "1 mg subcutaneous once weekly",
+    "diagnosis": "type 2 diabetes mellitus",
+    "icd10": "E11.9",
+    "request_date": "2026-01-07",
+    "urgency": "standard"
+  },
+  "tags": [
+    "form"
+  ]
+}

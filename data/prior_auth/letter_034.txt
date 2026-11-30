@@ -1,0 +1,16 @@
+From: office@clinic-3640.example
+To: pa-intake@payer.example
+Subject: PA request - Raymond Mitchell
+Date: 23 Mar 2026
+
+Hello,
+
+Please process a prior auth for Raymond Mitchell (DOB December 3, 1942, member MBR9970415).
+Requested: omalizumab, 150 mg subcutaneous every 4 weeks.
+Diagnosis: moderate persistent asthma, J45.40.
+
+
+Ordering provider is Dr. Mei Lin Zhao (NPI 1857293640).
+
+Thanks,
+Front desk

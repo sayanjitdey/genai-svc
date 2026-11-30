@@ -1,0 +1,19 @@
+{
+  "file": "letter_010.txt",
+  "expected": {
+    "patient_name": "David Johnson",
+    "date_of_birth": "1944-02-06",
+    "member_id": "MBR4420719",
+    "provider_name": "Dr. Laura Jensen",
+    "provider_npi": "1402938475",
+    "drug_requested": "denosumab",
+    "dose_frequency": "60 mg subcutaneous every 6 months",
+    "diagnosis": "postmenopausal osteoporosis",
+    "icd10": "M81.0",
+    "request_date": "2026-01-26",
+    "urgency": "standard"
+  },
+  "tags": [
+    "email"
+  ]
+}

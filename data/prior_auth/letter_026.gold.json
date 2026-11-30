@@ -1,0 +1,19 @@
+{
+  "file": "letter_026.txt",
+  "expected": {
+    "patient_name": "George Young",
+    "date_of_birth": "1946-03-31",
+    "member_id": "MBR1148263",
+    "provider_name": "Dr. Rebecca Stein",
+    "provider_npi": "1034958273",
+    "drug_requested": "empagliflozin",
+    "dose_frequency": "10mg PO daily",
+    "diagnosis": "chronic heart failure",
+    "icd10": "I50.22",
+    "request_date": "2026-03-04",
+    "urgency": "standard"
+  },
+  "tags": [
+    "pipe"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "file": "letter_038.txt",
+  "expected": {
+    "patient_name": "Larry Phillips",
+    "date_of_birth": "1954-09-15",
+    "member_id": "MBR8809627",
+    "provider_name": "Dr. Priya Raman",
+    "provider_npi": "1928374650",
+    "drug_requested": "ustekinumab",
+    "dose_frequency": "90mg SQ q8w",
+    "diagnosis": "Crohn's disease",
+    "icd10": "K50.90",
+    "request_date": "2026-04-01",
+    "urgency": "standard"
+  },
+  "tags": [
+    "pipe"
+  ]
+}

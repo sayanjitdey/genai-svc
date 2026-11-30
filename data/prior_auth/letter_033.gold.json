@@ -1,0 +1,19 @@
+{
+  "file": "letter_033.txt",
+  "expected": {
+    "patient_name": "Angela Carter",
+    "date_of_birth": "1978-02-09",
+    "member_id": "MBR3341982",
+    "provider_name": "Dr. Jonathan Ellis",
+    "provider_npi": "1096482735",
+    "drug_requested": "tofacitinib",
+    "dose_frequency": "5 mg orally twice daily",
+    "diagnosis": "rheumatoid arthritis",
+    "icd10": "M06.9",
+    "request_date": "2026-03-20",
+    "urgency": "standard"
+  },
+  "tags": [
+    "formal"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "file": "letter_046.txt",
+  "expected": {
+    "patient_name": "Ricardo Morales",
+    "date_of_birth": "1970-12-06",
+    "member_id": "MBR4466198",
+    "provider_name": "Dr. Laura Jensen",
+    "provider_npi": "1402938475",
+    "drug_requested": "etanercept",
+    "dose_frequency": "50 mg subcutaneous weekly",
+    "diagnosis": "psoriatic arthritis",
+    "icd10": "L40.50",
+    "request_date": "2026-04-20",
+    "urgency": "standard"
+  },
+  "tags": [
+    "email"
+  ]
+}

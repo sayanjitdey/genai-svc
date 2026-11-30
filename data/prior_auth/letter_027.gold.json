@@ -1,0 +1,19 @@
+{
+  "file": "letter_027.txt",
+  "expected": {
+    "patient_name": "Ruth King",
+    "date_of_birth": "1983-09-26",
+    "member_id": "MBR6620094",
+    "provider_name": "Dr. Omar Haddad",
+    "provider_npi": "1817364920",
+    "drug_requested": "tirzepatide",
+    "dose_frequency": "5 mg subcutaneous once weekly",
+    "diagnosis": "obesity",
+    "icd10": "E66.9",
+    "request_date": "2026-03-06",
+    "urgency": "standard"
+  },
+  "tags": [
+    "formal"
+  ]
+}

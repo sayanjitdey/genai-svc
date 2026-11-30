@@ -1,0 +1,19 @@
+{
+  "file": "letter_022.txt",
+  "expected": {
+    "patient_name": "Kevin Lewis",
+    "date_of_birth": "1988-04-16",
+    "member_id": "MBR5594187",
+    "provider_name": "Dr. Elena Petrova",
+    "provider_npi": "1649283750",
+    "drug_requested": "dupilumab",
+    "dose_frequency": "300 mg subcutaneously every 2 weeks",
+    "diagnosis": "atopic dermatitis",
+    "icd10": "L20.9",
+    "request_date": "2026-02-23",
+    "urgency": "standard"
+  },
+  "tags": [
+    "unusual_date_format"
+  ]
+}

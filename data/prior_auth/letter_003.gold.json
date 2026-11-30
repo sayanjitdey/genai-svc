@@ -1,0 +1,19 @@
+{
+  "file": "letter_003.txt",
+  "expected": {
+    "patient_name": "Linda Chen",
+    "date_of_birth": "1949-07-29",
+    "member_id": "MBR2209981",
+    "provider_name": "Dr. Marcus Feldman",
+    "provider_npi": "1730495821",
+    "drug_requested": "dupilumab",
+    "dose_frequency": "300mg SQ q2w",
+    "diagnosis": "atopic dermatitis",
+    "icd10": "L20.9",
+    "request_date": "2026-01-09",
+    "urgency": "standard"
+  },
+  "tags": [
+    "terse"
+  ]
+}

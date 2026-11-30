@@ -1,0 +1,16 @@
+From: office@clinic-9374.example
+To: pa-intake@payer.example
+Subject: PA request - Aisha Patel
+Date: 14 Jan 2026
+
+Hello,
+
+Please process a prior auth for Aisha Patel (DOB May 23, 1990, member MBR7741266).
+Requested: apixaban, 5 mg orally twice daily.
+Diagnosis: atrial fibrillation, I48.91.
+
+
+Ordering provider is Dr. Samuel Okafor (NPI 1861029374).
+
+Thanks,
+Front desk

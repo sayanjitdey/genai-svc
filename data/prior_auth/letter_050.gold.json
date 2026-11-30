@@ -1,0 +1,19 @@
+{
+  "file": "letter_050.txt",
+  "expected": {
+    "patient_name": "Leon Hughes",
+    "date_of_birth": "1969-03-17",
+    "member_id": "MBR7765402",
+    "provider_name": "Dr. Samuel Okafor",
+    "provider_npi": "1861029374",
+    "drug_requested": "adalimumab",
+    "dose_frequency": "40 mg subcutaneous every other week",
+    "diagnosis": "rheumatoid arthritis",
+    "icd10": "M06.9",
+    "request_date": "2026-04-29",
+    "urgency": "standard"
+  },
+  "tags": [
+    "formal"
+  ]
+}

@@ -1,0 +1,14 @@
+PRIOR AUTHORIZATION REQUEST FORM
+-------------------------------------
+Date of request : 04/22/2026
+Patient name    : Naomi Foster
+DOB             : 05/28/1987
+Member ID       : MBR8873301
+Prescriber      : Dr. Kevin Murphy
+Prescriber NPI  : 1569283740
+Medication      : erenumab
+Dose / frequency: 70 mg subcutaneous monthly
+Diagnosis       : chronic migraine
+ICD-10          : G43.709
+Reviewer notes  : None.
+-------------------------------------

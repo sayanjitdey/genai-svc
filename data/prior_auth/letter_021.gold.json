@@ -1,0 +1,19 @@
+{
+  "file": "letter_021.txt",
+  "expected": {
+    "patient_name": "Dorothy Clark",
+    "date_of_birth": "1952-08-01",
+    "member_id": "MBR2230954",
+    "provider_name": "Dr. Marcus Feldman",
+    "provider_npi": "1730495821",
+    "drug_requested": "semaglutide",
+    "dose_frequency": "1 mg subcutaneous once weekly",
+    "diagnosis": "type 2 diabetes mellitus",
+    "icd10": "E11.9",
+    "request_date": "2026-02-20",
+    "urgency": "standard"
+  },
+  "tags": [
+    "formal"
+  ]
+}

@@ -1,0 +1,6 @@
+PA REQUEST | 2026-02-18
+Member: Steven Harris | DOB 1973-02-28 | ID MBR8826473
+Provider: Dr. Priya Raman | NPI 1928374650
+Drug: adalimumab | Sig: 40mg SQ q2w
+Dx: rheumatoid arthritis | ICD-10: M06.9
+

@@ -1,0 +1,19 @@
+{
+  "file": "letter_045.txt",
+  "expected": {
+    "patient_name": "Evelyn Stewart",
+    "date_of_birth": "1945-02-14",
+    "member_id": "MBR6612765",
+    "provider_name": "Dr. Omar Haddad",
+    "provider_npi": "1817364920",
+    "drug_requested": "denosumab",
+    "dose_frequency": "60 mg subcutaneous every 6 months",
+    "diagnosis": "postmenopausal osteoporosis",
+    "icd10": "M81.0",
+    "request_date": "2026-04-17",
+    "urgency": "standard"
+  },
+  "tags": [
+    "formal"
+  ]
+}

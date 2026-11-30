@@ -1,0 +1,19 @@
+{
+  "file": "letter_028.txt",
+  "expected": {
+    "patient_name": "Edward Scott",
+    "date_of_birth": "1955-01-10",
+    "member_id": "MBR4497358",
+    "provider_name": "Dr. Laura Jensen",
+    "provider_npi": "1402938475",
+    "drug_requested": "pembrolizumab",
+    "dose_frequency": "200 mg IV every 3 weeks",
+    "diagnosis": "non-small cell lung cancer",
+    "icd10": "C34.90",
+    "request_date": "2026-03-09",
+    "urgency": "urgent"
+  },
+  "tags": [
+    "email"
+  ]
+}

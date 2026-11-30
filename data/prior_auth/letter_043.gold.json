@@ -1,0 +1,19 @@
+{
+  "file": "letter_043.txt",
+  "expected": {
+    "patient_name": "Diane Edwards",
+    "date_of_birth": "1976-04-30",
+    "member_id": "MBR9923589",
+    "provider_name": "Dr. Daniel Cho",
+    "provider_npi": "1578293046",
+    "drug_requested": "secukinumab",
+    "dose_frequency": "300 mg subcutaneous every 4 weeks",
+    "diagnosis": "plaque psoriasis",
+    "icd10": "L40.0",
+    "request_date": "2026-04-13",
+    "urgency": "standard"
+  },
+  "tags": [
+    "narrative"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "file": "letter_025.txt",
+  "expected": {
+    "patient_name": "Carol Allen",
+    "date_of_birth": "1959-06-13",
+    "member_id": "MBR9917730",
+    "provider_name": "Dr. Daniel Cho",
+    "provider_npi": "1578293046",
+    "drug_requested": "etanercept",
+    "dose_frequency": "50 mg subcutaneous weekly",
+    "diagnosis": "psoriatic arthritis",
+    "icd10": "L40.50",
+    "request_date": "2026-03-02",
+    "urgency": "standard"
+  },
+  "tags": [
+    "narrative"
+  ]
+}

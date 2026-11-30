@@ -1,0 +1,19 @@
+{
+  "file": "letter_036.txt",
+  "expected": {
+    "patient_name": "Henry Roberts",
+    "date_of_birth": "1958-10-29",
+    "member_id": "MBR6684531",
+    "provider_name": "Dr. Grace Obi",
+    "provider_npi": "1390284756",
+    "drug_requested": "teriparatide",
+    "dose_frequency": "20mcg SQ daily",
+    "diagnosis": "osteoporosis, high fracture risk",
+    "icd10": "M81.0",
+    "request_date": "2026-03-27",
+    "urgency": "standard"
+  },
+  "tags": [
+    "terse"
+  ]
+}

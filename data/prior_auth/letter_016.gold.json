@@ -1,0 +1,19 @@
+{
+  "file": "letter_016.txt",
+  "expected": {
+    "patient_name": "Paul Anderson",
+    "date_of_birth": "1985-01-27",
+    "member_id": "MBR9948201",
+    "provider_name": "Dr. Mei Lin Zhao",
+    "provider_npi": "1857293640",
+    "drug_requested": "omalizumab",
+    "dose_frequency": "150 mg subcutaneous every 4 weeks",
+    "diagnosis": "moderate persistent asthma",
+    "icd10": "J45.40",
+    "request_date": "2026-02-09",
+    "urgency": "standard"
+  },
+  "tags": [
+    "form"
+  ]
+}

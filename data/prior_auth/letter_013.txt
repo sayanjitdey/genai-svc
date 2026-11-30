@@ -1,0 +1,6 @@
+FAX 2 Feb 2026 -- PA REQ
+Pt: KAREN BROWN  DOB 03/21/1992  ID MBR5539027
+Rx: insulin glargine 20u SQ qhs
+Dx: type 1 diabetes mellitus (E10.9)
+Prescriber: Dr. Peter Novak NPI 1283746591
+NOTE: Patient is out of basal insulin and has had two DKA admissions this quarter; URGENT review needed.

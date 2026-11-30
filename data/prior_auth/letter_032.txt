@@ -1,0 +1,6 @@
+PA REQUEST | 2026-03-18
+Member: Frank Nelson | DOB 1950-08-14 | ID MBR7735206
+Provider: Dr. Fatima Rahman | NPI 1735928460
+Drug: insulin glargine | Sig: 20u SQ qhs
+Dx: type 1 diabetes mellitus | ICD-10: E10.9
+

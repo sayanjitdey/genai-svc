@@ -1,0 +1,19 @@
+{
+  "file": "letter_005.txt",
+  "expected": {
+    "patient_name": "Aisha Patel",
+    "date_of_birth": "1990-05-23",
+    "member_id": "MBR7741266",
+    "provider_name": "Dr. Samuel Okafor",
+    "provider_npi": "1861029374",
+    "drug_requested": "apixaban",
+    "dose_frequency": "5 mg orally twice daily",
+    "diagnosis": "atrial fibrillation",
+    "icd10": "I48.91",
+    "request_date": "2026-01-14",
+    "urgency": "standard"
+  },
+  "tags": [
+    "email"
+  ]
+}

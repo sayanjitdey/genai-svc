@@ -1,0 +1,19 @@
+{
+  "file": "letter_017.txt",
+  "expected": {
+    "patient_name": "Sandra Thomas",
+    "date_of_birth": "1947-05-15",
+    "member_id": "MBR1103578",
+    "provider_name": "Dr. Carlos Medina",
+    "provider_npi": "1624830957",
+    "drug_requested": "lenalidomide",
+    "dose_frequency": "25 mg orally days 1-21 of 28-day cycle",
+    "diagnosis": "multiple myeloma",
+    "icd10": "C90.00",
+    "request_date": "2026-02-11",
+    "urgency": "urgent"
+  },
+  "tags": [
+    "formal"
+  ]
+}

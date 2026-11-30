@@ -1,0 +1,14 @@
+PRIOR AUTHORIZATION REQUEST FORM
+-------------------------------------
+Date of request : 03/25/2026
+Patient name    : Julia Perez
+DOB             : 06/18/1986
+Member ID       : MBR1127740
+Prescriber      : Dr. Carlos Medina
+Prescriber NPI  : 1624830957
+Medication      : lenalidomide
+Dose / frequency: 25 mg orally days 1-21 of 28-day cycle
+Diagnosis       : multiple myeloma
+ICD-10          : C90.00
+Reviewer notes  : None.
+-------------------------------------

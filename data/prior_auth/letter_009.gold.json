@@ -1,0 +1,19 @@
+{
+  "file": "letter_009.txt",
+  "expected": {
+    "patient_name": "Barbara Kim",
+    "date_of_birth": "1957-08-25",
+    "member_id": "MBR6643082",
+    "provider_name": "Dr. Omar Haddad",
+    "provider_npi": "1817364920",
+    "drug_requested": "tirzepatide",
+    "dose_frequency": "5 mg subcutaneous once weekly",
+    "diagnosis": "obesity",
+    "icd10": "E66.9",
+    "request_date": "2026-01-23",
+    "urgency": "standard"
+  },
+  "tags": [
+    "form"
+  ]
+}

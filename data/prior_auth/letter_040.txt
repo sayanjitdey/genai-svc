@@ -1,0 +1,16 @@
+From: office@clinic-3750.example
+To: pa-intake@payer.example
+Subject: PA request - Victor Rossi - URGENT
+Date: 6 Apr 2026
+
+Hello,
+
+Please process a prior auth for Victor Rossi (DOB March 8, 1963, member MBR5578214).
+Requested: apixaban, 5 mg orally twice daily.
+Diagnosis: atrial fibrillation, I48.91.
+New atrial fibrillation with prior TIA; anticoagulation must start immediately. Urgent request.
+
+Ordering provider is Dr. Elena Petrova (NPI 1649283750).
+
+Thanks,
+Front desk

@@ -1,0 +1,14 @@
+PRIOR AUTHORIZATION REQUEST FORM
+-------------------------------------
+Date of request : 03/11/2026
+Patient name    : Sharon Green
+DOB             : 07/20/1969
+Member ID       : MBR8851620
+Prescriber      : Dr. Kevin Murphy
+Prescriber NPI  : 1569283740
+Medication      : erenumab
+Dose / frequency: 70 mg subcutaneous monthly
+Diagnosis       : chronic migraine
+ICD-10          : G43.709
+Reviewer notes  : None.
+-------------------------------------

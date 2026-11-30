@@ -1,0 +1,19 @@
+{
+  "file": "letter_032.txt",
+  "expected": {
+    "patient_name": "Frank Nelson",
+    "date_of_birth": "1950-08-14",
+    "member_id": "MBR7735206",
+    "provider_name": "Dr. Fatima Rahman",
+    "provider_npi": "1735928460",
+    "drug_requested": "insulin glargine",
+    "dose_frequency": "20u SQ qhs",
+    "diagnosis": "type 1 diabetes mellitus",
+    "icd10": "E10.9",
+    "request_date": "2026-03-18",
+    "urgency": "standard"
+  },
+  "tags": [
+    "pipe"
+  ]
+}

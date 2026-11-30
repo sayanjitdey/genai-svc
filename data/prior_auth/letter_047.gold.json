@@ -1,0 +1,19 @@
+{
+  "file": "letter_047.txt",
+  "expected": {
+    "patient_name": "Naomi Foster",
+    "date_of_birth": "1987-05-28",
+    "member_id": "MBR8873301",
+    "provider_name": "Dr. Kevin Murphy",
+    "provider_npi": "1569283740",
+    "drug_requested": "erenumab",
+    "dose_frequency": "70 mg subcutaneous monthly",
+    "diagnosis": "chronic migraine",
+    "icd10": "G43.709",
+    "request_date": "2026-04-22",
+    "urgency": "standard"
+  },
+  "tags": [
+    "form"
+  ]
+}

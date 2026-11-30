@@ -1,0 +1,19 @@
+{
+  "file": "letter_023.txt",
+  "expected": {
+    "patient_name": "Helen Walker",
+    "date_of_birth": "1964-10-05",
+    "member_id": "MBR7708825",
+    "provider_name": "Dr. Samuel Okafor",
+    "provider_npi": "1861029374",
+    "drug_requested": "apixaban",
+    "dose_frequency": "5 mg orally twice daily",
+    "diagnosis": "atrial fibrillation",
+    "icd10": "I48.91",
+    "request_date": "2026-02-25",
+    "urgency": "standard"
+  },
+  "tags": [
+    "form"
+  ]
+}

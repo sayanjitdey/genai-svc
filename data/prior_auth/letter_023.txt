@@ -1,0 +1,14 @@
+PRIOR AUTHORIZATION REQUEST FORM
+-------------------------------------
+Date of request : 02/25/2026
+Patient name    : Helen Walker
+DOB             : 10/05/1964
+Member ID       : MBR7708825
+Prescriber      : Dr. Samuel Okafor
+Prescriber NPI  : 1861029374
+Medication      : apixaban
+Dose / frequency: 5 mg orally twice daily
+Diagnosis       : atrial fibrillation
+ICD-10          : I48.91
+Reviewer notes  : None.
+-------------------------------------

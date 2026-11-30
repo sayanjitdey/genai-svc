@@ -1,0 +1,6 @@
+PA REQUEST | 2026-02-04
+Member: Daniel Wright | DOB 1951-12-12 | ID MBR7712340
+Provider: Dr. Fatima Rahman | NPI 1735928460
+Drug: sacubitril/valsartan | Sig: 49/51mg PO BID
+Dx: heart failure with reduced EF | ICD-10: I50.22
+

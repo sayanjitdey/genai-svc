@@ -1,0 +1,14 @@
+PRIOR AUTHORIZATION REQUEST FORM
+-------------------------------------
+Date of request : 04/08/2026
+Patient name    : Wendy Parker
+DOB             : 07/12/1991
+Member ID       : MBR7791653
+Prescriber      : Dr. Samuel Okafor
+Prescriber NPI  : 1861029374
+Medication      : dupilumab
+Dose / frequency: 300 mg subcutaneous every 2 weeks
+Diagnosis       : atopic dermatitis
+ICD-10          : L20.9
+Reviewer notes  : None.
+-------------------------------------

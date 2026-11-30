@@ -1,0 +1,19 @@
+{
+  "file": "letter_018.txt",
+  "expected": {
+    "patient_name": "Mark Jackson",
+    "date_of_birth": "1956-07-08",
+    "member_id": "MBR6657392",
+    "provider_name": "Dr. Grace Obi",
+    "provider_npi": "1390284756",
+    "drug_requested": "teriparatide",
+    "dose_frequency": "20 mcg subcutaneous daily",
+    "diagnosis": "osteoporosis, high fracture risk",
+    "icd10": "M81.0",
+    "request_date": "2026-02-13",
+    "urgency": "standard"
+  },
+  "tags": [
+    "narrative"
+  ]
+}

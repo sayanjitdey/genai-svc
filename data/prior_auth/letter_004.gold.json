@@ -1,0 +1,19 @@
+{
+  "file": "letter_004.txt",
+  "expected": {
+    "patient_name": "Robert Taylor",
+    "date_of_birth": "1965-01-18",
+    "member_id": "MBR5567103",
+    "provider_name": "Dr. Elena Petrova",
+    "provider_npi": "1649283750",
+    "drug_requested": "ustekinumab",
+    "dose_frequency": "90 mg subcutaneous every 8 weeks",
+    "diagnosis": "Crohn's disease",
+    "icd10": "K50.90",
+    "request_date": "2026-01-12",
+    "urgency": "urgent"
+  },
+  "tags": [
+    "formal"
+  ]
+}

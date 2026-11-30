@@ -1,0 +1,21 @@
+{
+  "file": "letter_015.txt",
+  "expected": {
+    "patient_name": "Nancy Davis",
+    "date_of_birth": "1960-09-03",
+    "member_id": "MBR3396615",
+    "provider_name": "Dr. Jonathan Ellis",
+    "provider_npi": "1096482735",
+    "drug_requested": "tofacitinib",
+    "dose_frequency": "5 mg orally twice daily",
+    "diagnosis": "rheumatoid arthritis",
+    "icd10": "M06.9",
+    "request_date": "2026-02-06",
+    "urgency": "standard"
+  },
+  "tags": [
+    "email",
+    "two_drugs",
+    "distractor:methotrexate"
+  ]
+}

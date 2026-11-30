@@ -1,0 +1,19 @@
+{
+  "file": "letter_040.txt",
+  "expected": {
+    "patient_name": "Victor Rossi",
+    "date_of_birth": "1963-03-08",
+    "member_id": "MBR5578214",
+    "provider_name": "Dr. Elena Petrova",
+    "provider_npi": "1649283750",
+    "drug_requested": "apixaban",
+    "dose_frequency": "5 mg orally twice daily",
+    "diagnosis": "atrial fibrillation",
+    "icd10": "I48.91",
+    "request_date": "2026-04-06",
+    "urgency": "urgent"
+  },
+  "tags": [
+    "email"
+  ]
+}

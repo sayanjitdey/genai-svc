@@ -1,0 +1,19 @@
+{
+  "file": "letter_008.txt",
+  "expected": {
+    "patient_name": "Michael Sanchez",
+    "date_of_birth": "1980-04-11",
+    "member_id": "MBR1156729",
+    "provider_name": "Dr. Rebecca Stein",
+    "provider_npi": "1034958273",
+    "drug_requested": "etanercept",
+    "dose_frequency": "50mg SQ qwk",
+    "diagnosis": "psoriatic arthritis",
+    "icd10": "L40.50",
+    "request_date": "2026-01-21",
+    "urgency": "standard"
+  },
+  "tags": [
+    "pipe"
+  ]
+}

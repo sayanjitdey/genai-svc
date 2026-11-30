@@ -1,0 +1,19 @@
+{
+  "file": "letter_037.txt",
+  "expected": {
+    "patient_name": "Teresa Turner",
+    "date_of_birth": "1967-05-06",
+    "member_id": "MBR4453096",
+    "provider_name": "Dr. Alan Whitfield",
+    "provider_npi": "1457392016",
+    "drug_requested": "semaglutide",
+    "dose_frequency": "1 mg subcutaneous once weekly",
+    "diagnosis": "type 2 diabetes mellitus",
+    "icd10": "E11.9",
+    "request_date": "2026-03-30",
+    "urgency": "standard"
+  },
+  "tags": [
+    "narrative"
+  ]
+}

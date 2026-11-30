@@ -1,0 +1,6 @@
+PA REQUEST | 2026-03-04
+Member: George Young | DOB 1946-03-31 | ID MBR1148263
+Provider: Dr. Rebecca Stein | NPI 1034958273
+Drug: empagliflozin | Sig: 10mg PO daily
+Dx: chronic heart failure | ICD-10: I50.22
+

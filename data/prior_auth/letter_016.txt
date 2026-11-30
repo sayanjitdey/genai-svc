@@ -1,0 +1,14 @@
+PRIOR AUTHORIZATION REQUEST FORM
+-------------------------------------
+Date of request : 02/09/2026
+Patient name    : Paul Anderson
+DOB             : 01/27/1985
+Member ID       : MBR9948201
+Prescriber      : Dr. Mei Lin Zhao
+Prescriber NPI  : 1857293640
+Medication      : omalizumab
+Dose / frequency: 150 mg subcutaneous every 4 weeks
+Diagnosis       : moderate persistent asthma
+ICD-10          : J45.40
+Reviewer notes  : None.
+-------------------------------------

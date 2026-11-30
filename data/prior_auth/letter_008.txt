@@ -1,0 +1,6 @@
+PA REQUEST | 2026-01-21
+Member: Michael Sanchez | DOB 1980-04-11 | ID MBR1156729
+Provider: Dr. Rebecca Stein | NPI 1034958273
+Drug: etanercept | Sig: 50mg SQ qwk
+Dx: psoriatic arthritis | ICD-10: L40.50
+

@@ -1,0 +1,14 @@
+PRIOR AUTHORIZATION REQUEST FORM
+-------------------------------------
+Date of request : 01/07/2026
+Patient name    : James O'Connor
+DOB             : 11/02/1971
+Member ID       : MBR8830155
+Prescriber      : Dr. Priya Raman
+Prescriber NPI  : 1928374650
+Medication      : semaglutide
+Dose / frequency: 1 mg subcutaneous once weekly
+Diagnosis       : type 2 diabetes mellitus
+ICD-10          : E11.9
+Reviewer notes  : None.
+-------------------------------------

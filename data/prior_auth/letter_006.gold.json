@@ -1,0 +1,19 @@
+{
+  "file": "letter_006.txt",
+  "expected": {
+    "patient_name": "Thomas Nguyen",
+    "date_of_birth": "1953-09-09",
+    "member_id": "MBR3318457",
+    "provider_name": "Dr. Hannah Brooks",
+    "provider_npi": "1295847361",
+    "drug_requested": "empagliflozin",
+    "dose_frequency": "10 mg orally once daily",
+    "diagnosis": "chronic heart failure",
+    "icd10": "I50.22",
+    "request_date": "2026-01-16",
+    "urgency": "standard"
+  },
+  "tags": [
+    "narrative"
+  ]
+}

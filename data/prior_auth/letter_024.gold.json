@@ -1,0 +1,19 @@
+{
+  "file": "letter_024.txt",
+  "expected": {
+    "patient_name": "Brian Hall",
+    "date_of_birth": "1977-12-22",
+    "member_id": "MBR3365541",
+    "provider_name": "Dr. Hannah Brooks",
+    "provider_npi": "1295847361",
+    "drug_requested": "ustekinumab",
+    "dose_frequency": "90mg SQ q8w",
+    "diagnosis": "Crohn's disease",
+    "icd10": "K50.90",
+    "request_date": "2026-02-27",
+    "urgency": "standard"
+  },
+  "tags": [
+    "terse"
+  ]
+}

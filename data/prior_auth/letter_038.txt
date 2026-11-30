@@ -1,0 +1,6 @@
+PA REQUEST | 2026-04-01
+Member: Larry Phillips | DOB 1954-09-15 | ID MBR8809627
+Provider: Dr. Priya Raman | NPI 1928374650
+Drug: ustekinumab | Sig: 90mg SQ q8w
+Dx: Crohn's disease | ICD-10: K50.90
+

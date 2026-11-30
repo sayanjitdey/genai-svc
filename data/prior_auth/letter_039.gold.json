@@ -1,0 +1,19 @@
+{
+  "file": "letter_039.txt",
+  "expected": {
+    "patient_name": "Gloria Campbell",
+    "date_of_birth": "1972-01-24",
+    "member_id": "MBR2246380",
+    "provider_name": "Dr. Marcus Feldman",
+    "provider_npi": "1730495821",
+    "drug_requested": "adalimumab",
+    "dose_frequency": "40 mg subcutaneous every other week",
+    "diagnosis": "rheumatoid arthritis",
+    "icd10": "M06.9",
+    "request_date": "2026-04-03",
+    "urgency": "standard"
+  },
+  "tags": [
+    "formal"
+  ]
+}

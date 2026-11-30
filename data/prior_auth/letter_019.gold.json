@@ -1,0 +1,19 @@
+{
+  "file": "letter_019.txt",
+  "expected": {
+    "patient_name": "Betty White-Collins",
+    "date_of_birth": "1939-11-19",
+    "member_id": "MBR4482016",
+    "provider_name": "Dr. Alan Whitfield",
+    "provider_npi": "1457392016",
+    "drug_requested": "denosumab",
+    "dose_frequency": "60mg SQ q6mo",
+    "diagnosis": "postmenopausal osteoporosis",
+    "icd10": "M81.0",
+    "request_date": "2026-02-16",
+    "urgency": "standard"
+  },
+  "tags": [
+    "terse"
+  ]
+}

@@ -1,0 +1,16 @@
+From: office@clinic-8475.example
+To: pa-intake@payer.example
+Subject: PA request - Edward Scott - URGENT
+Date: 9 Mar 2026
+
+Hello,
+
+Please process a prior auth for Edward Scott (DOB January 10, 1955, member MBR4497358).
+Requested: pembrolizumab, 200 mg IV every 3 weeks.
+Diagnosis: non-small cell lung cancer, C34.90.
+Imaging shows interval progression; therapy is time-sensitive. Please process urgently.
+
+Ordering provider is Dr. Laura Jensen (NPI 1402938475).
+
+Thanks,
+Front desk

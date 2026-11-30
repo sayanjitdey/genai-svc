@@ -1,0 +1,20 @@
+{
+  "file": "letter_007.txt",
+  "expected": {
+    "patient_name": "Patricia Williams",
+    "date_of_birth": null,
+    "member_id": "9902314",
+    "provider_name": "Dr. Daniel Cho",
+    "provider_npi": "1578293046",
+    "drug_requested": "pembrolizumab",
+    "dose_frequency": "200mg IV q3w",
+    "diagnosis": "non-small cell lung cancer",
+    "icd10": "C34.90",
+    "request_date": "2026-01-19",
+    "urgency": "urgent"
+  },
+  "tags": [
+    "terse",
+    "missing_field:date_of_birth"
+  ]
+}

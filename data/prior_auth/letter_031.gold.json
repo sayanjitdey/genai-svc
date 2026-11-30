@@ -1,0 +1,19 @@
+{
+  "file": "letter_031.txt",
+  "expected": {
+    "patient_name": "Cynthia Adams",
+    "date_of_birth": "1961-04-02",
+    "member_id": "MBR5560873",
+    "provider_name": "Dr. Peter Novak",
+    "provider_npi": "1283746591",
+    "drug_requested": "sacubitril/valsartan",
+    "dose_frequency": "49/51 mg orally twice daily",
+    "diagnosis": "heart failure with reduced EF",
+    "icd10": "I50.22",
+    "request_date": "2026-03-16",
+    "urgency": "standard"
+  },
+  "tags": [
+    "narrative"
+  ]
+}

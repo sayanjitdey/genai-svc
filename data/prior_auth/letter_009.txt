@@ -1,0 +1,14 @@
+PRIOR AUTHORIZATION REQUEST FORM
+-------------------------------------
+Date of request : 01/23/2026
+Patient name    : Barbara Kim
+DOB             : 08/25/1957
+Member ID       : MBR6643082
+Prescriber      : Dr. Omar Haddad
+Prescriber NPI  : 1817364920
+Medication      : tirzepatide
+Dose / frequency: 5 mg subcutaneous once weekly
+Diagnosis       : obesity
+ICD-10          : E66.9
+Reviewer notes  : None.
+-------------------------------------

@@ -1,0 +1,19 @@
+{
+  "file": "letter_048.txt",
+  "expected": {
+    "patient_name": "Walter Reyes",
+    "date_of_birth": "1953-10-11",
+    "member_id": "MBR2299054",
+    "provider_name": "Dr. Anita Desai",
+    "provider_npi": "1948372650",
+    "drug_requested": "pembrolizumab",
+    "dose_frequency": "200mg IV q3w",
+    "diagnosis": "non-small cell lung cancer",
+    "icd10": "C34.90",
+    "request_date": "2026-04-24",
+    "urgency": "standard"
+  },
+  "tags": [
+    "terse"
+  ]
+}
